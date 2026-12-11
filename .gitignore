@@ -13,3 +13,8 @@
 
 # Day 4 generated log files
 day4-bash/*.log
+
+# Day 6 Docker lab temporary files
+day6-docker/custom-nginx/.env
+day6-docker/custom-nginx/*.log
+day6-docker/custom-nginx/temporary-files/

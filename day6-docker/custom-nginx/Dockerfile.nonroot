@@ -1,0 +1,8 @@
+FROM nginx/nginx-unprivileged:stable
+
+LABEL project="DevOps Lock-In Day 6"
+LABEL purpose="Non-root Nginx deployment"
+
+COPY index.html /usr/share/nginx/html/index.html
+
+EXPOSE 8080

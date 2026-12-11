@@ -1,0 +1,16 @@
+# Stage 1: Prepare application files
+FROM alpine:3.22 AS builder
+
+WORKDIR /build
+
+COPY index.html .
+
+# Stage 2: Final runtime image
+FROM nginx/nginx-unprivileged:stable
+
+LABEL project="DevOps Lock-In Day 6"
+LABEL build-type="multi-stage"
+
+COPY --from=builder /build/index.html /usr/share/nginx/html/index.html
+
+EXPOSE 8080
